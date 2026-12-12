@@ -1,6 +1,6 @@
 from pathlib import Path
 
-LINE = "— because my tests mocked Stripe so faithfully that at 3:12 a.m., in front of Finance, production introduced my checkout code to Stripe for the first time."
+LINE = "— because my tests mocked Stripe as an API that always says yes; at 3:12 a.m., in front of Finance, production introduced my checkout code to the real Stripe, which said no."
 
 def main() -> None:
     out = Path("/output/entry.txt")
